@@ -1,0 +1,17 @@
+{
+ "paper": "ACL Anthology W02-2024",
+ "source": "hf:BramVanroy/conll2002 test",
+ "licence": "research",
+ "labels_by": "human annotators",
+ "note": "News in Spanish and Dutch.",
+ "rows": 1000,
+ "labels": {
+  "1": 966,
+  "0": 34
+ },
+ "langs": {
+  "es": 500,
+  "nl": 500
+ },
+ "sha256": "7c51ae4daebffa0f456baf19ed38275f3d32cf8d2eb2f71746a47ac2a5214ce4"
+}

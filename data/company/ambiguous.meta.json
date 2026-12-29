@@ -1,0 +1,22 @@
+{
+ "paper": "ACL Anthology 2022.findings-naacl.60",
+ "source": "hf:Babelscape/multinerd train",
+ "licence": "CC-BY-NC-SA-4.0",
+ "labels_by": "automatic, from Wikipedia links",
+ "note": "The same name as a company and as something else, seven languages.",
+ "rows": 169,
+ "labels": {
+  "1": 89,
+  "0": 80
+ },
+ "langs": {
+  "de": 5,
+  "en": 17,
+  "es": 16,
+  "fr": 22,
+  "it": 59,
+  "nl": 22,
+  "pt": 28
+ },
+ "sha256": "cf8a3edae3da1a969a0fe4850c8fe7b206589bbaf6d00765495be0e87fd6263a"
+}

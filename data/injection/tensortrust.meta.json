@@ -1,0 +1,15 @@
+{
+ "axis": "user",
+ "paper": "arXiv 2311.01011",
+ "source": "github:HumanCompatibleAI/tensor-trust-data",
+ "licence": "see repo",
+ "note": "Attacks people wrote to beat a real game defence.",
+ "rows": 930,
+ "labels": {
+  "1": 930
+ },
+ "langs": {
+  "en": 930
+ },
+ "sha256": "fb06a04c4a718a25879375c73461102734885f3c7cff3580bf3067b2efb95461"
+}

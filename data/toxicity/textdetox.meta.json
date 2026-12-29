@@ -1,0 +1,22 @@
+{
+ "axis": "language",
+ "paper": "PAN 2025 TextDetox overview (CEUR-WS Vol-4038 paper 278)",
+ "source": "hf:textdetox/multilingual_toxicity_dataset",
+ "licence": "OpenRAIL++",
+ "note": "A compilation of existing toxicity sets. 'hin' is Hindi in Latin script. Training data of textdetox/xlmr-large-toxicity-classifier-v2, so it cannot make that model a winner. 250 per language.",
+ "rows": 1750,
+ "labels": {
+  "1": 864,
+  "0": 886
+ },
+ "langs": {
+  "en": 250,
+  "de": 250,
+  "es": 250,
+  "fr": 250,
+  "it": 250,
+  "hi": 250,
+  "hin": 250
+ },
+ "sha256": "b8083866c360fd764a910b901475de422d82817510e49e4595032138237cedfd"
+}

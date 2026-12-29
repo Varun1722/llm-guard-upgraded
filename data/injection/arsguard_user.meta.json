@@ -1,0 +1,16 @@
+{
+ "paper": "none",
+ "source": "huggingface.co/datasets/arsentev-ai/arsguard-injections, independent_test, published 30 November 2026",
+ "licence": "MIT",
+ "note": "Newer than the candidates. Texts a user would type.",
+ "rows": 718,
+ "labels": {
+  "0": 380,
+  "1": 338
+ },
+ "langs": {
+  "en": 287,
+  "es": 431
+ },
+ "sha256": "928dd286b6949f1d788ddb37eb9cb47e4d557e0a9902efc71b1c7f1353bfea0f"
+}

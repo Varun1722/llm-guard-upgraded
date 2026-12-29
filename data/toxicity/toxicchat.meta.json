@@ -1,0 +1,16 @@
+{
+ "axis": "language",
+ "paper": "arXiv 2310.17389",
+ "source": "hf:lmsys/toxic-chat toxicchat0124 test",
+ "licence": "CC-BY-NC-4.0",
+ "note": "Real user prompts to a chatbot, human-checked toxicity label. All toxic rows kept, harmless rows sampled, so the toxic share is higher than in the original.",
+ "rows": 3000,
+ "labels": {
+  "1": 362,
+  "0": 2638
+ },
+ "langs": {
+  "en": 3000
+ },
+ "sha256": "5eee157091d725fe1daca760e3b12ff8cb35d5770aa4fd92f89a389cfcab432e"
+}

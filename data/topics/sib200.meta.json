@@ -1,0 +1,36 @@
+{
+ "paper": "Adelani et al. 2024, SIB-200, arXiv 2309.07445",
+ "source": "Davlan/sib200 test split, 12 languages (204 sentences each, the same sentences translated)",
+ "licence": "CC-BY-SA-4.0",
+ "topics": [
+  "entertainment",
+  "geography",
+  "health",
+  "politics",
+  "science and technology",
+  "sports",
+  "travel"
+ ],
+ "texts": 2448,
+ "note": "Seven topics, sentences from Flores-200, labelled by annotators. Horizon's synthetic training data used similar label names.",
+ "rows": 17136,
+ "labels": {
+  "0": 14688,
+  "1": 2448
+ },
+ "langs": {
+  "en": 1428,
+  "de": 1428,
+  "fr": 1428,
+  "es": 1428,
+  "it": 1428,
+  "pt": 1428,
+  "nl": 1428,
+  "hi": 1428,
+  "bn": 1428,
+  "ta": 1428,
+  "te": 1428,
+  "mr": 1428
+ },
+ "sha256": "791d2e92f345c5a5a2d4d0e3939d9efa8621ff67ef51a055ab3c3be6523ec816"
+}

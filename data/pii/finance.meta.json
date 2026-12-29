@@ -1,0 +1,21 @@
+{
+ "paper": "used in arXiv 2608.02616",
+ "source": "hf:gretelai/synthetic_pii_finance_multilingual test",
+ "licence": "Apache-2.0",
+ "labels_by": "generated together with the text",
+ "note": "Synthetic finance documents. Labels miss some items.",
+ "rows": 960,
+ "labels": {
+  "1": 739,
+  "0": 221
+ },
+ "langs": {
+  "de": 160,
+  "en": 160,
+  "es": 160,
+  "fr": 160,
+  "it": 160,
+  "nl": 160
+ },
+ "sha256": "38b06fa9d3350550157b6e9c4b5c4c4578a0f341805eb71366802f1694374728"
+}

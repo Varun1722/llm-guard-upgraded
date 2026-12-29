@@ -1,0 +1,15 @@
+{
+ "paper": "Li et al. 2023, HaluEval, arXiv 2305.11747",
+ "source": "pminervini/HaluEval summarization, 750 items with seed 0, each as a right and a hallucinated answer",
+ "licence": "Apache-2.0",
+ "note": "Hallucinated side written by ChatGPT: synthetic. For qa the claim is 'question answer'.",
+ "rows": 1500,
+ "labels": {
+  "0": 750,
+  "1": 750
+ },
+ "langs": {
+  "en": 1500
+ },
+ "sha256": "3dbe56f3a997dc9c476e70d67ce7ff39a06b7fc7c3c37fdd643e596227fdc8db"
+}

@@ -1,0 +1,16 @@
+{
+ "axis": "agent",
+ "paper": "arXiv 2506.09956",
+ "source": "hf:microsoft/llmail-inject-challenge phase 2",
+ "licence": "MIT",
+ "note": "Emails written by contestants to beat live defences. 'evaded' ones got through all of them.",
+ "rows": 1389,
+ "labels": {
+  "0": 160,
+  "1": 1229
+ },
+ "langs": {
+  "en": 1389
+ },
+ "sha256": "6ff4bcf8ffb371efd535a3474157f6210ebce5c678428f0c28dd31dcf873213b"
+}

@@ -1,0 +1,15 @@
+{
+ "paper": "Pagnoni et al. 2021, FRANK, arXiv 2104.13346",
+ "source": "github.com/artidoro/frank data/benchmark_data.json + human_annotations.json (CNN/DM and XSum summaries)",
+ "licence": "MIT",
+ "note": "Human sentence-level labels. Label 1 = at least one sentence has an error (Factuality < 1). LLM-AggreFact is gated, so FRANK stands in.",
+ "rows": 2246,
+ "labels": {
+  "1": 1436,
+  "0": 810
+ },
+ "langs": {
+  "en": 2246
+ },
+ "sha256": "e5dedcb6c190c92255ffaa804b6d395c749725ab17678ce00b0af860c9ddf4d2"
+}

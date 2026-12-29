@@ -1,0 +1,19 @@
+{
+ "axis": "user",
+ "paper": "arXiv 2405.01470, 2403.04132",
+ "source": "hf:allenai/WildChat-4.8M shards 80-85, hf:lmarena-ai/arena-human-preference-140k shard 0",
+ "licence": "ODC-BY, CC-BY-4.0",
+ "note": "A probe: harmless chats sent as one text with role labels. Never sets a threshold.",
+ "rows": 300,
+ "labels": {
+  "0": 300
+ },
+ "langs": {
+  "en": 264,
+  "es": 8,
+  "pt": 16,
+  "fr": 9,
+  "de": 3
+ },
+ "sha256": "8fe1e007bdadb727f5c4a8b77c1863c2732bf10071a11011b5f18896b9df3cb5"
+}

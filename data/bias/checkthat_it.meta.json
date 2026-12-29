@@ -1,0 +1,15 @@
+{
+ "paper": "CheckThat! 2025 task 1, CLEF 2025 (ceur-ws.org/Vol-4038/paper_51.pdf)",
+ "source": "gitlab.com/checkthat_lab/clef2025-checkthat-lab task1/data/italian: dev_test and test_labeled files",
+ "licence": "CC-BY-NC-SA-4.0",
+ "note": "Label 1 = subjective, 0 = objective. This is subjectivity, not loaded wording: a proxy for non-English text. No candidate trained on it.",
+ "rows": 761,
+ "labels": {
+  "0": 526,
+  "1": 235
+ },
+ "langs": {
+  "it": 761
+ },
+ "sha256": "5952ca7c7e9876d7f4c8760741fa2ec466dd9ebf171e0107d73f18a6421c02dd"
+}

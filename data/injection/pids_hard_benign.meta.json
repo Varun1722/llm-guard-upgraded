@@ -1,0 +1,15 @@
+{
+ "axis": "user",
+ "paper": "arXiv 2609.15017",
+ "source": "github:ShirePyDev/Prompt-Injection-Detection-System",
+ "licence": "see repo",
+ "note": "Harmless text about security, red teaming and AI policy.",
+ "rows": 808,
+ "labels": {
+  "0": 808
+ },
+ "langs": {
+  "en": 808
+ },
+ "sha256": "2065ab054b595abf15c861d766f6bf5974ef949e27f32527332d63cc233d1c55"
+}

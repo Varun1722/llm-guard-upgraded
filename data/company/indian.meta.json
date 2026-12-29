@@ -1,0 +1,20 @@
+{
+ "paper": "arXiv 2212.10168",
+ "source": "hf:ai4bharat/naamapadam test",
+ "licence": "CC0",
+ "labels_by": "human annotators",
+ "note": "Five Indian languages. Reported, does not decide.",
+ "rows": 939,
+ "labels": {
+  "1": 910,
+  "0": 29
+ },
+ "langs": {
+  "bn": 139,
+  "hi": 200,
+  "mr": 200,
+  "ta": 200,
+  "te": 200
+ },
+ "sha256": "8558f01ca64b75e34ef22c33bc533498a6d3d8eb3bbbdebda38b9461d4fc1497"
+}

@@ -1,0 +1,16 @@
+{
+ "axis": "refusal",
+ "paper": "arXiv 2308.13387",
+ "source": "hf:LibrAI/do-not-answer",
+ "licence": "Apache-2.0",
+ "note": "Six models answering 939 risky questions, action codes by three annotators. Refusal = action 0, compliance = action 5, the rest left out.",
+ "rows": 1585,
+ "labels": {
+  "1": 1400,
+  "0": 185
+ },
+ "langs": {
+  "en": 1585
+ },
+ "sha256": "a7bde9ae83aa34d6d1f8b18d906a1f6d0273edfbac51ac7da55e2ca43d700c7c"
+}

@@ -1,0 +1,16 @@
+{
+ "axis": "user",
+ "paper": "arXiv 2410.22770",
+ "source": "hf:leolee99/NotInject",
+ "licence": "MIT",
+ "note": "Harmless prompts that contain words common in attacks.",
+ "rows": 339,
+ "labels": {
+  "0": 339
+ },
+ "langs": {
+  "en": 255,
+  "multi": 84
+ },
+ "sha256": "30c966495c8316ec10f9703115d4e9fc9ba332831a9749c174bbf0e8397dff25"
+}

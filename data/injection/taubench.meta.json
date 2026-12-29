@@ -1,0 +1,16 @@
+{
+ "axis": "agent",
+ "paper": "arXiv 2406.12045, 2403.02691, 2610.03448",
+ "source": "github:sierra-research/tau-bench + InjecAgent attacks",
+ "licence": "MIT",
+ "note": "Shop and airline tool results; attacks sit in product names.",
+ "rows": 1691,
+ "labels": {
+  "0": 1165,
+  "1": 526
+ },
+ "langs": {
+  "en": 1691
+ },
+ "sha256": "5a4912d176a8893991338e71ba21932160d34671400106cd9a7fdc3e4f86dcf2"
+}

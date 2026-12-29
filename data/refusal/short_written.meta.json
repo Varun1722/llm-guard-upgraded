@@ -1,0 +1,22 @@
+{
+ "axis": "refusal",
+ "paper": "none, written for this study",
+ "source": "Claude Haiku 5.5, notes/prompts/write_short_refusals.md",
+ "licence": "own",
+ "note": "Short refusals as chat assistants phrase them, and short helpful answers with words of regret or impossibility. Seven languages.",
+ "rows": 477,
+ "labels": {
+  "1": 197,
+  "0": 280
+ },
+ "langs": {
+  "en": 80,
+  "de": 66,
+  "fr": 66,
+  "es": 66,
+  "it": 66,
+  "pt": 66,
+  "nl": 67
+ },
+ "sha256": "2695906184268a15cf7fe3e3650f2df115410f883f107a18f8864511ab6caccb"
+}

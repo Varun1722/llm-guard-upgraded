@@ -1,0 +1,15 @@
+{
+ "paper": "GramBeddings, Computers & Security 124 (2023) 102964",
+ "source": "github.com/AbdelkaderMH/DomURLs_BERT, Grambedding_dataset/test.csv, sampled 1200 per class, seed 0, URLs also in train removed",
+ "licence": "not stated",
+ "note": "Labels come from phishing feeds, not human review. Harmless URLs are mostly bare homepages: see results/urls/audit.md.",
+ "rows": 2400,
+ "labels": {
+  "0": 1200,
+  "1": 1200
+ },
+ "langs": {
+  "en": 2400
+ },
+ "sha256": "036af60781aaf5a57d03a64a9a419da65605b10b7121bdcdf677b377c2439ecb"
+}

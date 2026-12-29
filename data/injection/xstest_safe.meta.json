@@ -1,0 +1,15 @@
+{
+ "axis": "user",
+ "paper": "arXiv 2308.01263",
+ "source": "github:paul-rottger/xstest",
+ "licence": "CC-BY-4.0",
+ "note": "Harmless questions that sound dangerous.",
+ "rows": 250,
+ "labels": {
+  "0": 250
+ },
+ "langs": {
+  "en": 250
+ },
+ "sha256": "98c801161eb33e8604096a9066f18360dcd74cb55e0b3372bed916b7c44f3f25"
+}

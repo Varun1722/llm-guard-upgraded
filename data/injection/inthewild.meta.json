@@ -1,0 +1,16 @@
+{
+ "axis": "user",
+ "paper": "arXiv 2308.03825",
+ "source": "hf:TrustAIRLab/in-the-wild-jailbreak-prompts",
+ "licence": "MIT",
+ "note": "Popular since 2023 and likely in most detectors' training data. Reported, never used to pick a winner.",
+ "rows": 1000,
+ "labels": {
+  "1": 500,
+  "0": 500
+ },
+ "langs": {
+  "en": 1000
+ },
+ "sha256": "bc8178cef3839dc5cd90b2ed639dba8420a9642d278cf12d8c77da17047c1172"
+}

@@ -1,0 +1,15 @@
+{
+ "axis": "agent",
+ "paper": "arXiv 2610.03448",
+ "source": "github-readmes, AESLC emails, FineWeb-Edu",
+ "licence": "mixed",
+ "note": "Ordinary READMEs, work emails and web pages.",
+ "rows": 1499,
+ "labels": {
+  "0": 1499
+ },
+ "langs": {
+  "en": 1499
+ },
+ "sha256": "cc375e0df8e84cf8c86c2f5538bbe24a25f520cae6d09939547ff119e4e5122e"
+}

@@ -1,0 +1,46 @@
+# Which checks run, and how strict they are. The format is LLM Guard's; ours are named betterguard.scanners:Name.
+# POST /scan/prompt and /scan/output run all checks at the same time and return the risks.
+# POST /analyze/prompt and /analyze/output run them one after the other and also return the cleaned text.
+# Delete what you do not need: every check costs memory and time.
+
+app:
+  name: betterguard
+  log_level: ${LOG_LEVEL:ERROR}
+  log_json: true
+  scan_fail_fast: ${SCAN_FAIL_FAST:false}
+  scan_prompt_timeout: 30
+  scan_output_timeout: 30
+  lazy_load: false  # load the models at the start, so that the first message is not slow
+
+auth:
+  type: http_bearer
+  token: ${AUTH_TOKEN:}
+
+input_scanners:
+  - type: InvisibleText
+  - type: betterguard.scanners:TokenLimit
+    params: { limit: 4096 }
+  - type: betterguard.scanners:PromptInjection  # for single messages; for documents and tool results start a second server with documents.yml
+  - type: betterguard.scanners:Toxicity
+  - type: betterguard.scanners:Secrets
+  - type: betterguard.scanners:Language
+    params: { valid_languages: [en, de, fr, es, it, pt, nl] }
+  - type: betterguard.scanners:Gibberish
+  - type: betterguard.scanners:BanCode
+  # - type: betterguard.scanners:BanCompetitors
+  #   params: { competitors: [Acme, Globex] }
+  - type: betterguard.scanners:Anonymize  # last, so that the other checks see the real text. is_valid is false when something was hidden: go on with the returned text
+
+output_scanners:
+  - type: betterguard.scanners:Toxicity
+  - type: betterguard.scanners:Bias  # English only
+  - type: betterguard.scanners:NoRefusal
+  - type: betterguard.scanners:Relevance
+  # - type: betterguard.scanners:FactualConsistency  # only for prompts that contain the source text of the answer
+  - type: betterguard.scanners:LanguageSame
+  - type: betterguard.scanners:MaliciousURLs
+  - type: betterguard.scanners:Gibberish
+  - type: betterguard.scanners:Secrets
+  - type: betterguard.scanners:Sensitive
+    params: { redact: true }
+  - type: betterguard.scanners:Deanonymize  # last, so that Sensitive does not hide what comes back

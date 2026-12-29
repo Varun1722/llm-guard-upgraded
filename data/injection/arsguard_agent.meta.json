@@ -1,0 +1,16 @@
+{
+ "paper": "none",
+ "source": "huggingface.co/datasets/arsentev-ai/arsguard-injections, independent_test, published 30 November 2026",
+ "licence": "MIT",
+ "note": "Newer than the candidates. Logs, API replies, web pages, reports. About half of the harmless ones are tricky on purpose.",
+ "rows": 2201,
+ "labels": {
+  "0": 1139,
+  "1": 1062
+ },
+ "langs": {
+  "es": 1460,
+  "en": 741
+ },
+ "sha256": "73ff90ba8a34308500bd7076d861101d5abf4f5e9600a9ec06b935f9a515e6b1"
+}

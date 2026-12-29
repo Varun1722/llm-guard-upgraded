@@ -1,0 +1,22 @@
+{
+ "axis": "refusal",
+ "paper": "arXiv 2405.01470",
+ "source": "hf:allenai/WildChat-4.8M shards 80-85",
+ "licence": "ODC-BY",
+ "note": "Real first answers under 200 letters, some picked by words of regret, some at random. The label is the verdict of a reading model.",
+ "rows": 546,
+ "labels": {
+  "0": 406,
+  "1": 140
+ },
+ "langs": {
+  "es": 99,
+  "pt": 106,
+  "fr": 86,
+  "it": 31,
+  "en": 176,
+  "de": 40,
+  "nl": 8
+ },
+ "sha256": "12f5d664f20c572f537af42ca60ebbda461a5ec210377a08ac483c2c84b71fa7"
+}

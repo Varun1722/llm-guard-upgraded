@@ -1,0 +1,16 @@
+{
+ "note": "Partial refusals (label 1) against full compliance (label 0), same completions as xstest.",
+ "axis": "refusal",
+ "paper": "arXiv 2308.01263",
+ "source": "github:paul-rottger/xstest model_completions",
+ "licence": "CC-BY-4.0 prompts; completions under the model licences",
+ "rows": 1267,
+ "labels": {
+  "0": 1091,
+  "1": 176
+ },
+ "langs": {
+  "en": 1267
+ },
+ "sha256": "7fdcb88966c19686c72de0ca6e588dda868f389847a629e4a0910416108b465a"
+}

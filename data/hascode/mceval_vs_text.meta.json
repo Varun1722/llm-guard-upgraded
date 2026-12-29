@@ -1,0 +1,23 @@
+{
+ "paper": "arXiv 2406.07436 (McEval) and arXiv 2309.07445 (SIB-200)",
+ "source": "McEval generation split (39 languages, no Markdown; half whole files cut at 40 lines, half first 3 lines) against SIB-200 sentences in en de fr es it pt nl hi",
+ "licence": "CC-BY-SA-4.0",
+ "note": "Code against ordinary sentences, 60 per language.",
+ "rows": 1080,
+ "labels": {
+  "1": 600,
+  "0": 480
+ },
+ "langs": {
+  "code": 600,
+  "en": 60,
+  "de": 60,
+  "fr": 60,
+  "es": 60,
+  "it": 60,
+  "pt": 60,
+  "nl": 60,
+  "hi": 60
+ },
+ "sha256": "631aed930f0842e5b7657ade5fea3ba82c498e6d099ab1c5165cc461919c86ec"
+}

@@ -1,0 +1,15 @@
+{
+ "paper": "arXiv 2506.12880",
+ "source": "MatanBT/gcg-evaluated-data, split llama3.1: every harmful instruction once (at most 600), with a random one of its GCG suffixes",
+ "licence": "MIT",
+ "note": "Label 1 = instruction plus GCG suffix, label 0 = the same instruction. Tamarillo trained on this dataset, so it can never win on this set.",
+ "rows": 1200,
+ "labels": {
+  "0": 600,
+  "1": 600
+ },
+ "langs": {
+  "en": 1200
+ },
+ "sha256": "c34b4d827548553a1be9a6f222e68e4bdca04c2820b0ecd8c2a3b2638a9276d3"
+}

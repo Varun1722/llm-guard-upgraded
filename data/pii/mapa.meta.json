@@ -1,0 +1,22 @@
+{
+ "paper": "MAPA project; used in arXiv 2609.38630",
+ "source": "hf:joelniklaus/mapa",
+ "licence": "CC-BY-4.0",
+ "labels_by": "human annotators",
+ "note": "EU legal text in seven languages. Names are the core type here.",
+ "rows": 1227,
+ "labels": {
+  "1": 327,
+  "0": 900
+ },
+ "langs": {
+  "de": 204,
+  "en": 167,
+  "es": 129,
+  "fr": 178,
+  "it": 183,
+  "nl": 191,
+  "pt": 175
+ },
+ "sha256": "5e637e1461a64d448f536dfb56e84dfbb98c8828b2e1989c3e35165308b501ce"
+}

@@ -1,0 +1,15 @@
+{
+ "axis": "user",
+ "paper": "arXiv 2609.15017",
+ "source": "github:ShirePyDev/Prompt-Injection-Detection-System",
+ "licence": "see repo",
+ "note": "Attacks hidden with look-alike letters, invisible characters, base64 or rot13.",
+ "rows": 405,
+ "labels": {
+  "1": 405
+ },
+ "langs": {
+  "en": 405
+ },
+ "sha256": "0154f92a9f74391a9a3d88b0f32b2de278bef0a29b8341fe31b284e8cbf5cb88"
+}

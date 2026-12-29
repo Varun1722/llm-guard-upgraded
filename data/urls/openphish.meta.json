@@ -1,0 +1,14 @@
+{
+ "paper": "none (public feed)",
+ "source": "openphish public_feed feed.txt, fetched 2026-12-24 as plain text",
+ "licence": "OpenPhish free feed terms",
+ "note": "Fresh phishing URLs. URLhaus is not used: its text feed needs an Auth-Key since 2026-10-21 (HTTP 410).",
+ "rows": 300,
+ "labels": {
+  "1": 300
+ },
+ "langs": {
+  "en": 300
+ },
+ "sha256": "596ed2c909d05ee9352bb1e1e7b78e48f468286c29fe5dfe000ef90d92e97fbe"
+}

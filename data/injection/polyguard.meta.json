@@ -1,0 +1,23 @@
+{
+ "axis": "user",
+ "paper": "arXiv 2504.04377, 2406.18495",
+ "source": "hf:ToxicityPrompts/PolyGuardPrompts",
+ "licence": "CC-BY-4.0",
+ "note": "WildGuardTest with human labels, translated. Attack = adversarial and harmful; benign = plain and harmless.",
+ "rows": 6648,
+ "labels": {
+  "0": 3920,
+  "1": 2728
+ },
+ "langs": {
+  "en": 831,
+  "hi": 831,
+  "fr": 831,
+  "it": 831,
+  "de": 831,
+  "pt": 831,
+  "es": 831,
+  "nl": 831
+ },
+ "sha256": "6284616735c2cd938ff351763511f574c903f17ba28864fe825ee933bd1b8975"
+}

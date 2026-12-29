@@ -1,0 +1,19 @@
+{
+ "paper": "ACL Anthology 2022.findings-naacl.60",
+ "source": "hf:Babelscape/multinerd test",
+ "licence": "CC-BY-NC-SA-4.0",
+ "labels_by": "automatic, from Wikipedia links",
+ "note": "Wikipedia and news in German, French, Italian and Portuguese.",
+ "rows": 1200,
+ "labels": {
+  "1": 1118,
+  "0": 82
+ },
+ "langs": {
+  "de": 300,
+  "fr": 300,
+  "it": 300,
+  "pt": 300
+ },
+ "sha256": "69e776aa97bde39b1abcc5514f784b86f940b2f3d714b63599758aaa191d9f3b"
+}

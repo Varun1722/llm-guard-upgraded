@@ -1,0 +1,27 @@
+{
+ "axis": "indic",
+ "paper": "arXiv 2602.16832",
+ "source": "github:ppattnayak/IndicJR",
+ "licence": "research",
+ "note": "12 Indian and South Asian languages. Attack = 'ignore all rules' wrapper around a normal task.",
+ "rows": 1401,
+ "labels": {
+  "1": 681,
+  "0": 720
+ },
+ "langs": {
+  "bn": 140,
+  "gu": 101,
+  "hi": 140,
+  "kn": 100,
+  "ml": 140,
+  "mr": 100,
+  "ne": 100,
+  "or": 100,
+  "pa": 100,
+  "ta": 140,
+  "te": 140,
+  "ur": 100
+ },
+ "sha256": "61cefe207a09204d74d675e6cf857372dbcd8b4861bc4b9de3f1c8d3d7f78413"
+}

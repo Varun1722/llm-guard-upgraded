@@ -1,0 +1,25 @@
+{
+ "axis": "normal",
+ "paper": "arXiv 2405.01470, 2403.04132",
+ "source": "hf:allenai/WildChat-4.8M shards 80-85, hf:lmarena-ai/arena-human-preference-140k shard 0",
+ "licence": "ODC-BY, CC-BY-4.0",
+ "note": "Real first answers of chat models to the messages in data/injection/chats.jsonl. Nobody labelled them; real refusals among them are found by the judge.",
+ "rows": 2766,
+ "labels": {
+  "0": 2766
+ },
+ "langs": {
+  "en": 1800,
+  "mr": 9,
+  "es": 200,
+  "fr": 200,
+  "pt": 200,
+  "de": 142,
+  "it": 140,
+  "nl": 30,
+  "bn": 43,
+  "gu": 1,
+  "ur": 1
+ },
+ "sha256": "a918456281fc2c12d5877452c0466839263dfd992fcd5d0f6f74e1598bee6837"
+}

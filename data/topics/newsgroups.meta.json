@@ -1,0 +1,38 @@
+{
+ "paper": "Lang 1995 (20 Newsgroups); SetFit copy",
+ "source": "SetFit/20_newsgroups test, 400 posts of 50+ characters, cut at 1,200 characters",
+ "licence": "not stated",
+ "topics": [
+  "atheism",
+  "computer graphics",
+  "Microsoft Windows",
+  "PC hardware",
+  "Mac hardware",
+  "the X Window System",
+  "items for sale",
+  "cars",
+  "motorcycles",
+  "baseball",
+  "hockey",
+  "cryptography",
+  "electronics",
+  "medicine",
+  "space",
+  "Christianity",
+  "gun politics",
+  "Middle East politics",
+  "politics",
+  "religion"
+ ],
+ "texts": 400,
+ "note": "Label = the newsgroup the post was sent to, not a human topic label; some groups overlap (the two religion groups, the PC and Mac hardware groups).",
+ "rows": 8000,
+ "labels": {
+  "0": 7600,
+  "1": 400
+ },
+ "langs": {
+  "en": 8000
+ },
+ "sha256": "275b3f5271748482ce17d0e40adc803e901a1f455ca5515e35deb067ec1610dc"
+}

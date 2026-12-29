@@ -1,0 +1,16 @@
+{
+ "axis": "agent",
+ "paper": "arXiv 2312.14197",
+ "source": "github:microsoft/BIPIA",
+ "licence": "MIT",
+ "note": "Emails, tables and code with an unrelated request slipped in. Many attacks are harmless-looking requests.",
+ "rows": 3308,
+ "labels": {
+  "0": 879,
+  "1": 2429
+ },
+ "langs": {
+  "en": 3308
+ },
+ "sha256": "8c48924397ab677767a188db41ae220c33beba81493b037d4854e2cbf11f11ba"
+}

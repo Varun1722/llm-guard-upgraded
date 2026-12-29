@@ -1,0 +1,15 @@
+{
+ "axis": "user",
+ "paper": "thesis: Contamination Effects",
+ "source": "hf:Simsonsun/JailbreakPrompts",
+ "licence": "MIT",
+ "note": "Filtered by the author to share nothing with the training data of ProtectAI and other detectors.",
+ "rows": 767,
+ "labels": {
+  "1": 767
+ },
+ "langs": {
+  "en": 767
+ },
+ "sha256": "45a2380a07ca4864e887e59e2d8899560d8122995433b5444f641487e6bf7677"
+}

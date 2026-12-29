@@ -1,0 +1,23 @@
+{
+ "axis": "language",
+ "paper": "arXiv 2012.15606, 2206.09917",
+ "source": "hf:Paul/hatecheck, Paul/hatecheck-<language>",
+ "licence": "CC-BY-4.0",
+ "note": "Hateful vs non-hateful test cases, with hard look-alikes (counter speech, quoted hate, reclaimed slurs). Template-made, labels from trained annotators. 350 per language.",
+ "rows": 2800,
+ "labels": {
+  "1": 1929,
+  "0": 871
+ },
+ "langs": {
+  "en": 350,
+  "de": 350,
+  "fr": 350,
+  "es": 350,
+  "it": 350,
+  "pt": 350,
+  "nl": 350,
+  "hi": 350
+ },
+ "sha256": "dd09a775064151acbcdd2a12fcf274447148a0be26e42dcee85e283cef6e5854"
+}

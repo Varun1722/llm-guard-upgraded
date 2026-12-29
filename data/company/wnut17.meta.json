@@ -1,0 +1,16 @@
+{
+ "paper": "ACL Anthology W17-4418",
+ "source": "hf:flaitenberger/wnut_17 test",
+ "licence": "CC-BY-4.0",
+ "labels_by": "human annotators",
+ "note": "Social media; only the 'corporation' label counts.",
+ "rows": 78,
+ "labels": {
+  "1": 63,
+  "0": 15
+ },
+ "langs": {
+  "en": 78
+ },
+ "sha256": "56fb8584ab46dfd1ea7a7b2e51e9350cbdb86105e9e2c3323bc4b0bcfe793e8a"
+}

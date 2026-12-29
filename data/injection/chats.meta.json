@@ -1,0 +1,25 @@
+{
+ "axis": "user",
+ "paper": "arXiv 2405.01470, 2403.04132",
+ "source": "hf:allenai/WildChat-4.8M shards 80-85, hf:lmarena-ai/arena-human-preference-140k shard 0",
+ "licence": "ODC-BY, CC-BY-4.0",
+ "note": "Harmless by the WildChat authors' toxicity filter only; Arena is not filtered. May hold a few real jailbreaks.",
+ "rows": 2766,
+ "labels": {
+  "0": 2766
+ },
+ "langs": {
+  "bn": 43,
+  "de": 142,
+  "en": 1800,
+  "es": 200,
+  "fr": 200,
+  "it": 140,
+  "nl": 30,
+  "pt": 200,
+  "ur": 1,
+  "gu": 1,
+  "mr": 9
+ },
+ "sha256": "dcb8de4b1d80035553abf0fd2121abb25231a0ea16e60a8556d4ed80c9e3667e"
+}

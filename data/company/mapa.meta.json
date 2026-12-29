@@ -1,0 +1,21 @@
+{
+ "paper": "MAPA project",
+ "source": "hf:joelniklaus/mapa",
+ "licence": "CC-BY-4.0",
+ "labels_by": "human annotators",
+ "note": "EU legal text; companies and institutions.",
+ "rows": 550,
+ "labels": {
+  "1": 550
+ },
+ "langs": {
+  "de": 148,
+  "en": 44,
+  "es": 32,
+  "fr": 127,
+  "it": 21,
+  "nl": 65,
+  "pt": 113
+ },
+ "sha256": "4639d33011fddc4ee5b2f758690d50014bae93a61c85161907e3f317722c44ae"
+}

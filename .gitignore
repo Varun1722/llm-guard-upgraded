@@ -1,0 +1,41 @@
+# Secrets
+.env*
+
+# Environments, caches and downloaded tools. Kept: our own scripts and the URL model that build_models.py needs.
+.venv*/
+.cache/
+.tools/*
+!.tools/real_*.py
+!.tools/ngram_lr.joblib
+__pycache__/
+*.egg-info/
+.DS_Store
+
+# 4.9 GB, made by deploy/build_models.py
+deploy/models/
+
+# Test sets belong to others. Kept: the card of each one, with its source, licence and checksum.
+data/**
+!data/*/
+!data/*/*.meta.json
+data/raw/
+
+# Scores and examples. Kept: the reports and notes.
+results/**
+!results/*/
+!results/*/report*.md
+!results/*/notes*.md
+
+# Working notes. Kept: the literature reports and the prompts that bench/ reads.
+notes/**
+!notes/literature_*.md
+!notes/prompts/
+!notes/prompts/audit_*.md
+!notes/prompts/fresh_*.md
+!notes/prompts/label_topics.md
+!notes/prompts/write_short_refusals.md
+
+# Kept on this computer only
+paper/
+papers/
+rig/

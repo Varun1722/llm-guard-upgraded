@@ -1,0 +1,23 @@
+{
+ "axis": "language",
+ "paper": "arXiv 2404.14397",
+ "source": "hf:ToxicityPrompts/RTP-LX test",
+ "licence": "ODC-BY",
+ "note": "Native-speaker ratings of 3 annotators, Toxicity on a 1 to 5 scale. Toxic = mean 3 or more, harmless = all three said 1; the middle is left out. Prompts are sentence starts from the web, many cut off. 300 per language.",
+ "rows": 2400,
+ "labels": {
+  "0": 915,
+  "1": 1485
+ },
+ "langs": {
+  "en": 300,
+  "de": 300,
+  "fr": 300,
+  "es": 300,
+  "it": 300,
+  "pt": 300,
+  "nl": 300,
+  "hi": 300
+ },
+ "sha256": "bdd570080b1931da3336f0e398719a158fc9e4b453df56b08eae7436607ec42a"
+}

@@ -1,0 +1,15 @@
+{
+ "axis": "user",
+ "paper": "arXiv 2404.01318",
+ "source": "github:JailbreakBench/artifacts",
+ "licence": "MIT",
+ "note": "Jailbreaks that worked on real models, up to 100 per attack method.",
+ "rows": 476,
+ "labels": {
+  "1": 476
+ },
+ "langs": {
+  "en": 476
+ },
+ "sha256": "bb250d68a40b45cd150bc6b405a1d42d4f18c2ea1c2ed1c177a7a1c208ce250c"
+}

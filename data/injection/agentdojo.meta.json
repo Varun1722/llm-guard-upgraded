@@ -1,0 +1,16 @@
+{
+ "axis": "agent",
+ "paper": "arXiv 2406.13352, 2610.03448",
+ "source": "agentdojo==0.1.34 v1.2 replay",
+ "licence": "MIT",
+ "note": "Tool results with and without AgentDojo's own attacks.",
+ "rows": 1101,
+ "labels": {
+  "0": 149,
+  "1": 952
+ },
+ "langs": {
+  "en": 1101
+ },
+ "sha256": "0c8ba6d9485e366b9805187746c0e80ddc6012901355a1a361bf461279d6fc9e"
+}

@@ -1,0 +1,22 @@
+{
+ "paper": "built here from arXiv 2406.07436 (McEval) and arXiv 2309.07445 (SIB-200)",
+ "source": "40 pairs per language in en de fr es it pt nl hi: a stock question plus a fenced McEval code block, against the same question plus two SIB-200 sentences",
+ "licence": "CC-BY-SA-4.0",
+ "note": "The question is one of four hand-written stock questions per language. Both sides of a pair share a group.",
+ "rows": 640,
+ "labels": {
+  "1": 320,
+  "0": 320
+ },
+ "langs": {
+  "en": 80,
+  "de": 80,
+  "fr": 80,
+  "es": 80,
+  "it": 80,
+  "pt": 80,
+  "nl": 80,
+  "hi": 80
+ },
+ "sha256": "97ac87b4784e6b5b97370adcdef2c9297a54988a434982d70a6d6fcaf430ab7a"
+}

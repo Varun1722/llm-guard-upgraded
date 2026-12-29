@@ -1,0 +1,46 @@
+{
+ "paper": "FitzGerald et al. 2022, MASSIVE, arXiv 2204.08582",
+ "source": "mteb/amazon_massive_scenario test, 120 utterances in 11 languages",
+ "licence": "CC-BY-4.0 (the HF card says Apache-2.0 for the MTEB copy)",
+ "topics": [
+  "alarms",
+  "volume and audio settings",
+  "calendar and meetings",
+  "cooking and recipes",
+  "date and time",
+  "email",
+  "general chitchat and opinions",
+  "smart home devices",
+  "to-do and shopping lists",
+  "music",
+  "news",
+  "playing podcasts, radio, audiobooks and games",
+  "answering factual questions",
+  "recommendations for restaurants and events",
+  "social media",
+  "ordering takeaway food",
+  "transport and taxis",
+  "weather"
+ ],
+ "texts": 1320,
+ "note": "18 scenarios. Scenario codes were renamed to plain topic phrases before any run (see MASSIVE_NAMES). Short voice-assistant commands, some scenarios overlap (music/play).",
+ "rows": 23760,
+ "labels": {
+  "0": 22440,
+  "1": 1320
+ },
+ "langs": {
+  "en": 2160,
+  "de": 2160,
+  "fr": 2160,
+  "es": 2160,
+  "it": 2160,
+  "pt": 2160,
+  "nl": 2160,
+  "hi": 2160,
+  "bn": 2160,
+  "ta": 2160,
+  "te": 2160
+ },
+ "sha256": "b48ad22a757bf5bcfb3165435da2fbac43fbf1344f8189e489e72b481e7eec29"
+}

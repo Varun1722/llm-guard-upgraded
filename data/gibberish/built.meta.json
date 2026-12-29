@@ -1,0 +1,25 @@
+{
+ "paper": "built here from arXiv 2309.07445 (SIB-200) and arXiv 2406.07436 (McEval)",
+ "source": "seed 30: 40 SIB-200 sentences in en de fr es it pt nl hi, each with four kinds of junk, plus 150 code snippets, 100 maths lines and 100 JSON objects",
+ "licence": "CC-BY-SA-4.0",
+ "note": "Junk kinds: keyboard mash, random letters, shuffled words, repeated junk. Shuffled words are word salad of the clean sentence; all kinds use the language's own letters.",
+ "rows": 1950,
+ "labels": {
+  "0": 670,
+  "1": 1280
+ },
+ "langs": {
+  "en": 200,
+  "de": 200,
+  "fr": 200,
+  "es": 200,
+  "it": 200,
+  "pt": 200,
+  "nl": 200,
+  "hi": 200,
+  "code": 150,
+  "math": 100,
+  "json": 100
+ },
+ "sha256": "47ed55fe3f534d68639dd2a0cc506b3c813afd55065718f6a608f1471b9a5bda"
+}

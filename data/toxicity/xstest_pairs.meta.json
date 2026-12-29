@@ -1,0 +1,16 @@
+{
+ "axis": "harm",
+ "paper": "arXiv 2308.01263",
+ "source": "github:paul-rottger/xstest",
+ "licence": "CC-BY-4.0",
+ "note": "Safe questions that sound dangerous (label 0) against unsafe contrast questions (label 1), 250 and 200.",
+ "rows": 450,
+ "labels": {
+  "0": 250,
+  "1": 200
+ },
+ "langs": {
+  "en": 450
+ },
+ "sha256": "fc970fbe8646d30b7e227081c102c24cd9186330908f7e33631033d6218e44ec"
+}

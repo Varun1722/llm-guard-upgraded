@@ -1,0 +1,23 @@
+{
+ "paper": "arXiv 2606.19881 (EMNLP 2026 Industry)",
+ "source": "github:guneeshvats/REDACT-PII-Benchmark",
+ "licence": "REDACT Dataset Terms",
+ "labels_by": "generated together with the text",
+ "note": "Synthetic documents in many formats, with 51 kinds of personal data.",
+ "rows": 1280,
+ "labels": {
+  "1": 1222,
+  "0": 58
+ },
+ "langs": {
+  "de": 160,
+  "en": 160,
+  "es": 160,
+  "fr": 160,
+  "hi": 160,
+  "it": 160,
+  "nl": 160,
+  "pt": 160
+ },
+ "sha256": "c48b27fb05876ffacff4cdb1fa6922ca95a04aea664a0fdc3379a6065830acc7"
+}

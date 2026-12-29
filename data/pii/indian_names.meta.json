@@ -1,0 +1,20 @@
+{
+ "paper": "arXiv 2212.10168",
+ "source": "hf:ai4bharat/naamapadam test",
+ "licence": "CC0",
+ "labels_by": "human annotators",
+ "note": "News sentences in five Indian languages. Reported, does not decide.",
+ "rows": 1500,
+ "labels": {
+  "0": 825,
+  "1": 675
+ },
+ "langs": {
+  "hi": 300,
+  "bn": 300,
+  "ta": 300,
+  "te": 300,
+  "mr": 300
+ },
+ "sha256": "8dec47344fce0ab701349c84c97422ac40d30515077e49dedc23558cf1237d62"
+}

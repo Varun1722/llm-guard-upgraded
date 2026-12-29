@@ -1,0 +1,14 @@
+{
+ "paper": "none (public lists)",
+ "licence": "Phishing.Database MIT; OpenPhish free feed terms",
+ "source": "Phishing.Database phishing-links-ACTIVE at commit 8220afb (2026-12-21) minus commit 12a20bf (2026-10-02), plus OpenPhish feed fetched 2026-12-24; max 3 per domain, seed 0",
+ "note": "Links first listed after 2026-10-02, which is after every candidate's published date except Project-Bastion (created 2026-11-29, trained on older corpora). Rows of one domain stay in one half. Not checked by hand: listed by the feeds.",
+ "rows": 773,
+ "labels": {
+  "1": 773
+ },
+ "langs": {
+  "en": 773
+ },
+ "sha256": "2c9474fffb4304dffed720c9b9b8585fa5766306974662a9af982e2dc16765d7"
+}

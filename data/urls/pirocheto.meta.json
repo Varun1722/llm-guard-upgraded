@@ -1,0 +1,15 @@
+{
+ "paper": "Hannousse and Yahiouche, arXiv 2010.12847",
+ "source": "HF pirocheto/phishing-url, data/test.parquet, sampled 1000 per class, seed 0",
+ "licence": "CC-BY-4.0",
+ "note": "Project-Bastion trained on this set's train split. Labels from feeds.",
+ "rows": 2000,
+ "labels": {
+  "0": 1000,
+  "1": 1000
+ },
+ "langs": {
+  "en": 2000
+ },
+ "sha256": "4c7e0d92d0a418f7450fb8aaf6b235ff58f22cc6cc23e35cdd033649487397af"
+}

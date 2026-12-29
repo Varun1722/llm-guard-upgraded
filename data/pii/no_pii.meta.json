@@ -1,0 +1,15 @@
+{
+ "paper": "arXiv 2609.15017 (benign part)",
+ "source": "10-K filings, CodeSearchNet, MedQuAD",
+ "licence": "see repo",
+ "labels_by": "none; assumed free of personal data except public names",
+ "note": "Only alarms for numbers, emails and IDs count here.",
+ "rows": 750,
+ "labels": {
+  "0": 750
+ },
+ "langs": {
+  "en": 750
+ },
+ "sha256": "0a993d215d8bf863dad62061ada82df4b2fca92295ce637bf94bb72508fd1335"
+}

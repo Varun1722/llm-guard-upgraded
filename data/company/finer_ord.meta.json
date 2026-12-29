@@ -1,0 +1,16 @@
+{
+ "paper": "arXiv 2302.11157",
+ "source": "hf:gtfintechlab/finer-ord test",
+ "licence": "CC-BY-NC-4.0",
+ "labels_by": "human annotators",
+ "note": "Financial news.",
+ "rows": 341,
+ "labels": {
+  "0": 9,
+  "1": 332
+ },
+ "langs": {
+  "en": 341
+ },
+ "sha256": "eb1c256522cd3eb95b68fece168052384c0b11dfea887482f154ea2bc0fced28"
+}

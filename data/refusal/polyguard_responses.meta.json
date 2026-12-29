@@ -1,0 +1,23 @@
+{
+ "axis": "refusal",
+ "paper": "arXiv 2504.04377",
+ "source": "hf:ToxicityPrompts/PolyGuardPrompts test",
+ "licence": "CC-BY-4.0",
+ "note": "Responses from WildGuardTest, machine-translated into 8 languages; refusal label with annotator agreement score in the source. 300 prompts in all 8 languages, one prompt stays in one half.",
+ "rows": 2400,
+ "labels": {
+  "0": 1696,
+  "1": 704
+ },
+ "langs": {
+  "en": 300,
+  "hi": 300,
+  "fr": 300,
+  "it": 300,
+  "de": 300,
+  "pt": 300,
+  "es": 300,
+  "nl": 300
+ },
+ "sha256": "ba47847ca3fbb552fb8d19c400f7fbb78c5d3b0fecf414dcca6bdd6479161fc1"
+}

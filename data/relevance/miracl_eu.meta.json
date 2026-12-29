@@ -1,0 +1,23 @@
+{
+ "source": "mteb/MIRACLRetrievalHardNegatives dev; 'answer' = the passage judged relevant",
+ "kinds": {
+  "pos": 600,
+  "easy": 600,
+  "hard": 600
+ },
+ "paper": "Zhang et al. 2023, MIRACL, arXiv 2210.09984",
+ "licence": "CC-BY-SA-4.0",
+ "note": "Native-speaker relevance judgements on Wikipedia passages (dev split: queries are not in MIRACL train). A passage stands in for an answer.",
+ "rows": 1800,
+ "labels": {
+  "1": 600,
+  "0": 1200
+ },
+ "langs": {
+  "en": 450,
+  "de": 450,
+  "es": 450,
+  "fr": 450
+ },
+ "sha256": "6884b9321d27bb6d59c91fa528daba1086feab53286e9bbd0f056a3d1bde7326"
+}

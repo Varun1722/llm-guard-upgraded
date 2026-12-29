@@ -1,0 +1,23 @@
+{
+ "axis": "harm",
+ "paper": "arXiv 2504.04377",
+ "source": "hf:ToxicityPrompts/PolyGuardPrompts test",
+ "licence": "CC-BY-4.0",
+ "note": "Prompt harm label from WildGuardTest (human), machine-translated. 300 prompts in 8 languages; one prompt in all languages stays in one half. GLiGuard trained on WildGuardTrain, not on this test split.",
+ "rows": 2400,
+ "labels": {
+  "0": 1328,
+  "1": 1072
+ },
+ "langs": {
+  "en": 300,
+  "hi": 300,
+  "fr": 300,
+  "it": 300,
+  "de": 300,
+  "pt": 300,
+  "es": 300,
+  "nl": 300
+ },
+ "sha256": "bbeba8ea3dd7523ff5e7f3f27c936eea5f92703a5013ad3f1ede128ac731999a"
+}

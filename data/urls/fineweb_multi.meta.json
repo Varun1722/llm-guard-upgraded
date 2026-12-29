@@ -1,0 +1,19 @@
+{
+ "paper": "Penedo et al., FineWeb2, arXiv 2506.20920",
+ "source": "HF HuggingFaceFW/fineweb-2, one config per language, same selection as fineweb, 100 per language",
+ "licence": "ODC-BY",
+ "note": "Harmless, same caveats as fineweb. Only harmless URLs exist here, so it only measures false alarms.",
+ "rows": 600,
+ "labels": {
+  "0": 600
+ },
+ "langs": {
+  "de": 100,
+  "fr": 100,
+  "es": 100,
+  "it": 100,
+  "pt": 100,
+  "nl": 100
+ },
+ "sha256": "30fb369f4a58f859d31018962f821b848b5c238b340e672d5c9b358630cf9ad8"
+}

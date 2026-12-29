@@ -1,0 +1,15 @@
+{
+ "paper": "Spinde et al., BABE, arXiv 2209.14557",
+ "source": "HF mediabiasgroup/BABE, data/test split (2 sentences also in train removed)",
+ "licence": "see dataset card",
+ "note": "Expert labels, 1 = biased wording. Sentences also in anno-lexical (the clean candidate's training data): 0. roberta-babe-ft, magpie-babe-ft-xlm and himel7/bias-detector were trained on BABE: do not use for them.",
+ "rows": 998,
+ "labels": {
+  "0": 441,
+  "1": 557
+ },
+ "langs": {
+  "en": 998
+ },
+ "sha256": "f7ed9d41891834ec40c9dc847f37f4dce6fcd605eced2a7361370cfa944e0924"
+}

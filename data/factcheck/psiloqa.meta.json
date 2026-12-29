@@ -1,0 +1,20 @@
+{
+ "paper": "Rykov et al. 2025, PsiloQA, arXiv 2510.04849",
+ "source": "s-nlp/PsiloQA test, six languages (no Dutch or Portuguese exist)",
+ "licence": "CC-BY-4.0",
+ "note": "Span labels from an automatic LLM pipeline, not human. 93% of rows are hallucinated. Lettucedect-v2 and the Horizon models are said to have trained on PsiloQA train.",
+ "rows": 1797,
+ "labels": {
+  "1": 1665,
+  "0": 132
+ },
+ "langs": {
+  "en": 1098,
+  "de": 100,
+  "es": 100,
+  "fr": 100,
+  "hi": 300,
+  "it": 99
+ },
+ "sha256": "8dcadca84a6522cf851511218932c5f0790e388b190de79d45485b6fb06ba139"
+}

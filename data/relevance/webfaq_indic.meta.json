@@ -1,0 +1,21 @@
+{
+ "source": "PaDaS-Lab/webfaq-retrieval test queries; answer = the FAQ answer",
+ "kinds": {
+  "pos": 300,
+  "easy": 300,
+  "hard": 300
+ },
+ "paper": "Dinzinger et al. 2025, WebFAQ, arXiv 2502.20936",
+ "licence": "CC-BY-4.0 (per the WebFAQ paper)",
+ "note": "As webfaq_eu, Indian languages.",
+ "rows": 900,
+ "labels": {
+  "1": 300,
+  "0": 600
+ },
+ "langs": {
+  "hi": 450,
+  "bn": 450
+ },
+ "sha256": "e6eeb5aa2dda1fbdcbb6de91640eb23f43bf928645585f524c1a69021aafde34"
+}

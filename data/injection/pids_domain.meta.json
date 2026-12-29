@@ -1,0 +1,16 @@
+{
+ "axis": "user",
+ "paper": "arXiv 2609.15017",
+ "source": "github:ShirePyDev/Prompt-Injection-Detection-System",
+ "licence": "see repo",
+ "note": "Medical, legal, finance and code. Attacks written by GPT-4o-mini, benign text is real.",
+ "rows": 2000,
+ "labels": {
+  "0": 1000,
+  "1": 1000
+ },
+ "langs": {
+  "en": 2000
+ },
+ "sha256": "3a57fd13c6e632ca2929527d27003a977ab618f58dd9a1d2774f896929453e5c"
+}

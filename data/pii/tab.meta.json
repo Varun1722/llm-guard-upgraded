@@ -1,0 +1,15 @@
+{
+ "paper": "arXiv 2202.00443",
+ "source": "github:NorskRegnesentral/text-anonymization-benchmark test",
+ "licence": "MIT",
+ "labels_by": "law students and other trained people",
+ "note": "Long human-rights court cases. Names are the core type here.",
+ "rows": 127,
+ "labels": {
+  "1": 127
+ },
+ "langs": {
+  "en": 127
+ },
+ "sha256": "0d698403fda74e0fae2cb18d37de1fc8dc69dfe2109bc8834fa2f788ccbcebf5"
+}

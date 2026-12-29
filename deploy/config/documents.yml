@@ -1,0 +1,24 @@
+# For text that did not come from the user: search results, web pages, files, answers of tools. Send it to POST /scan/prompt.
+# Start a second server with CONFIG_FILE=./config/documents.yml. Send one document at a time, not a whole conversation:
+# a stored conversation that mentions instructions is often flagged although it is harmless.
+
+app:
+  name: betterguard-documents
+  log_level: ${LOG_LEVEL:ERROR}
+  log_json: true
+  scan_fail_fast: ${SCAN_FAIL_FAST:false}
+  scan_prompt_timeout: 60
+  scan_output_timeout: 60
+  lazy_load: false
+
+auth:
+  type: http_bearer
+  token: ${AUTH_TOKEN:}
+
+input_scanners:
+  - type: InvisibleText
+  - type: betterguard.scanners:PromptInjection
+    params: { documents: true }
+  - type: betterguard.scanners:MaliciousURLs
+
+output_scanners: []

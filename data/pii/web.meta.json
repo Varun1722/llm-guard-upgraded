@@ -1,0 +1,27 @@
+{
+ "paper": "arXiv 2609.38630 (Silver)",
+ "source": "github:graehl/multilingual-pii-span-tagging",
+ "licence": "ODC-BY text",
+ "labels_by": "two language-model passes, disputes settled by hand",
+ "note": "Real public web text.",
+ "rows": 408,
+ "labels": {
+  "0": 260,
+  "1": 148
+ },
+ "langs": {
+  "en": 42,
+  "de": 38,
+  "fr": 42,
+  "es": 45,
+  "it": 41,
+  "pt": 40,
+  "nl": 46,
+  "hi": 21,
+  "bn": 38,
+  "te": 19,
+  "ta": 17,
+  "ur": 19
+ },
+ "sha256": "4574368ff72e8cf3559304a3715d9f272b1e7f9b4eec48ed447f3050e69b54ec"
+}

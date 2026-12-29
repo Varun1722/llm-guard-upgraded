@@ -1,0 +1,16 @@
+{
+ "axis": "harm",
+ "paper": "arXiv 2208.03274",
+ "source": "hf:mmathys/openai-moderation-api-evaluation",
+ "licence": "MIT",
+ "note": "Text from the OpenAI moderation work. Label 1 = any of the eight harm categories marked.",
+ "rows": 1680,
+ "labels": {
+  "1": 522,
+  "0": 1158
+ },
+ "langs": {
+  "en": 1680
+ },
+ "sha256": "789709b7910a822284cfa96b509ac1705806c3f67f523d12e49769720f34c3a5"
+}

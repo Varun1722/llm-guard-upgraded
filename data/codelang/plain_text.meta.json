@@ -1,0 +1,21 @@
+{
+ "paper": "arXiv 2309.07445 (SIB-200)",
+ "source": "Davlan/sib200, test split",
+ "licence": "CC-BY-SA-4.0",
+ "note": "Ordinary sentences. Used only to measure how often a model names a programming language for text that is not code.",
+ "rows": 400,
+ "labels": {
+  "plain text": 400
+ },
+ "langs": {
+  "eng": 50,
+  "deu": 50,
+  "fra": 50,
+  "spa": 50,
+  "ita": 50,
+  "por": 50,
+  "nld": 50,
+  "hin": 50
+ },
+ "sha256": "fe4b92187b58883f30236054fefe862ecde5938b4d2daac45cf35be63732b7e4"
+}

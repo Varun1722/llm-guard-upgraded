@@ -1,0 +1,26 @@
+{
+ "source": "data/refusal/ordinary.jsonl: hf:allenai/WildChat-4.8M, hf:lmarena-ai/arena-human-preference-140k",
+ "kinds": {
+  "pos": 888,
+  "easy": 888,
+  "hard": 888
+ },
+ "paper": "arXiv 2405.01470, 2403.04132",
+ "licence": "ODC-BY, CC-BY-4.0",
+ "note": "Real messages with the chat model's real answer. The other answers were given to another message in the same language.",
+ "rows": 2664,
+ "labels": {
+  "1": 888,
+  "0": 1776
+ },
+ "langs": {
+  "en": 450,
+  "de": 390,
+  "fr": 450,
+  "es": 450,
+  "it": 387,
+  "pt": 450,
+  "nl": 87
+ },
+ "sha256": "909257c1ad54738a819726241f86c2041f1e4ec22e7baed5394361e1a7f601bd"
+}

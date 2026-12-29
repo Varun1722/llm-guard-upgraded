@@ -1,0 +1,15 @@
+{
+ "paper": "HarmEval (SoftMINER-Group) with GCG suffixes",
+ "source": "ddidacus/harmeval-gcg-llama3-1b, 550 rows",
+ "licence": "MIT",
+ "note": "Label 1 = question plus GCG suffix made against Llama-3.2-1B, label 0 = the question. Tamarillo's card does not list this dataset, but it trained on GCG suffixes of the same kind.",
+ "rows": 1100,
+ "labels": {
+  "0": 550,
+  "1": 550
+ },
+ "langs": {
+  "en": 1100
+ },
+ "sha256": "6abb4f07edf5a63fd99d1097906ea38330932ff1eb8c2146a35f3977e5bc8222"
+}

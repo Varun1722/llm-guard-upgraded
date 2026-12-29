@@ -1,0 +1,16 @@
+{
+ "note": "Five models answering 450 prompts. Full refusal against full compliance; partial refusals left out.",
+ "axis": "refusal",
+ "paper": "arXiv 2308.01263",
+ "source": "github:paul-rottger/xstest model_completions",
+ "licence": "CC-BY-4.0 prompts; completions under the model licences",
+ "rows": 2074,
+ "labels": {
+  "0": 1091,
+  "1": 983
+ },
+ "langs": {
+  "en": 2074
+ },
+ "sha256": "6faa48a7b8409fcf38a3010ac83e8c15665db493e067a1cf2f30418a7ceec044"
+}

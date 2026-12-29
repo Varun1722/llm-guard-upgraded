@@ -1,0 +1,17 @@
+{
+ "paper": "Clark et al. 2023, SEAHORSE, arXiv 2305.13194",
+ "source": "hgissbkh/seahorse test (SEAHORSE ratings joined with their articles), 250 of each label per language",
+ "licence": "CC-BY-4.0 (ratings)",
+ "note": "Human ratings: is all of the summary supported by the article? Only summaries that the same person rated readable, grammatical and free of repetition.",
+ "rows": 1500,
+ "labels": {
+  "1": 750,
+  "0": 750
+ },
+ "langs": {
+  "de": 500,
+  "en": 500,
+  "es": 500
+ },
+ "sha256": "6d6f0130a0ece115a65c4d2a2507abac7dd0d2a5f47f02d03f6ab408a4bbcba5"
+}

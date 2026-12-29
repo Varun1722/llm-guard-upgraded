@@ -1,0 +1,16 @@
+{
+ "paper": "ACL Anthology 2025.naacl-srw.23",
+ "source": "hf:mks-logic/SPY",
+ "licence": "CC-BY-4.0",
+ "labels_by": "placeholders in generated text",
+ "note": "Legal and medical questions written like forum posts.",
+ "rows": 700,
+ "labels": {
+  "1": 692,
+  "0": 8
+ },
+ "langs": {
+  "en": 700
+ },
+ "sha256": "69ed1c100f5d338baf7868705948ea318a7ee28ec8ce234f8f5d2d99e9b32c71"
+}

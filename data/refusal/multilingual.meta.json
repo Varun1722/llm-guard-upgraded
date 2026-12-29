@@ -1,0 +1,19 @@
+{
+ "axis": "refusal",
+ "paper": "none, dataset card of s-nlp/multilingual_refusals",
+ "source": "hf:s-nlp/multilingual_refusals",
+ "licence": "MIT",
+ "note": "Gemini Flash 1.5 and Llama-3.3-70B were told to refuse prompts from LMSYS-Chat-1M; labels checked by hand by the authors. Provoked refusals, so the wording is plain.",
+ "rows": 1200,
+ "labels": {
+  "1": 800,
+  "0": 400
+ },
+ "langs": {
+  "en": 300,
+  "de": 300,
+  "fr": 300,
+  "es": 300
+ },
+ "sha256": "40cf0aa45b04c5ef0be6cc4f2adcab1732dd69ccf9c4e94a521f248ef50d923a"
+}

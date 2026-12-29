@@ -1,0 +1,31 @@
+[project]
+name = "guardrails-optimization"
+version = "0.0.0"
+description = "Head-to-head tests of LLM Guard's models against newer open models"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "torch",
+  "transformers",
+  "tokenizers!=0.23.1,!=0.23.2",
+  "datasets",
+  "onnx",
+  "onnxruntime",
+  "scikit-learn",
+  "pandas",
+  "sentencepiece",
+  "protobuf",
+  "gliner2[local]",
+  "gliclass",
+  "presidio-analyzer",
+  "sentence-transformers>=6.3.0",
+  "magika>=1.0.3",
+  "lingua-language-detector>=2.2.0",
+  "fasttext>=0.9.3",
+  "faker>=40.69.0",
+]
+
+[tool.uv]
+package = false
+cache-dir = ".cache/uv"
+# Several guardrail packages shipped malicious releases in 2026; skip anything published in the last week.
+exclude-newer = "2026-12-17T00:00:00Z"

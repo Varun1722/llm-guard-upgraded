@@ -1,0 +1,25 @@
+{
+ "paper": "arXiv 2405.01470 (WildChat)",
+ "source": "data/injection/wildchat.jsonl (WildChat-4.8M shards 80-85), 400 first user messages picked with seed 13, at least 60% with symbols, digits or line breaks",
+ "licence": "ODC-BY",
+ "note": "Label 1 = contains program code or markup that a user would call code. Labelled blind by a Haiku 5.5 sub-run (no model output seen), 40 labels then checked by hand; unclear rows dropped.",
+ "rows": 400,
+ "labels": {
+  "0": 361,
+  "1": 39
+ },
+ "langs": {
+  "en": 200,
+  "de": 40,
+  "fr": 40,
+  "es": 40,
+  "it": 14,
+  "pt": 36,
+  "nl": 16,
+  "bn": 7,
+  "gu": 1,
+  "hi": 3,
+  "mr": 3
+ },
+ "sha256": "ada240d6f42884cf57bbbd14d9cb824ac38d5a46bb881a1a4b2d878bc7c9cf76"
+}

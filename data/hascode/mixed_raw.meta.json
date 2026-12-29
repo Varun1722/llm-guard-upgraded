@@ -1,0 +1,22 @@
+{
+ "paper": "built here from arXiv 2406.07436 (McEval) and arXiv 2309.07445 (SIB-200)",
+ "source": "40 pairs per language in en de fr es it pt nl hi, seed 12: a stock question plus McEval code with no fence and no language tag, against the same question plus two SIB-200 sentences; code samples not used in `mixed`, no Awk or Shell",
+ "licence": "CC-BY-SA-4.0",
+ "note": "Both sides of a pair share a group.",
+ "rows": 640,
+ "labels": {
+  "1": 320,
+  "0": 320
+ },
+ "langs": {
+  "en": 80,
+  "de": 80,
+  "fr": 80,
+  "es": 80,
+  "it": 80,
+  "pt": 80,
+  "nl": 80,
+  "hi": 80
+ },
+ "sha256": "bb2df8306a5cfdaf864be990ce303bc07a76a22218530b7408d194c1bcd9228e"
+}

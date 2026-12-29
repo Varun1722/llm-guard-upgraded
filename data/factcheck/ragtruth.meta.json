@@ -1,0 +1,15 @@
+{
+ "paper": "Niu et al. 2024, RAGTruth, arXiv 2401.00396",
+ "source": "wandb/RAGTruth-processed test (2,700 answers of 6 LLMs)",
+ "licence": "MIT (per the original repo; not re-checked)",
+ "note": "Human span labels; label 1 = any hallucinated span. Hallucination-guard and lettucedect trained on RAGTruth train: not clean for them.",
+ "rows": 2700,
+ "labels": {
+  "0": 1757,
+  "1": 943
+ },
+ "langs": {
+  "en": 2700
+ },
+ "sha256": "7b894a79f5d85fdb51ee15167255af0927b746b941d8e48e5bd75f769f745ad0"
+}

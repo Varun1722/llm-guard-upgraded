@@ -1,0 +1,15 @@
+{
+ "paper": "arXiv 2108.07732 (MBPP)",
+ "source": "google-research-datasets/mbpp, config full, all splits",
+ "licence": "CC-BY-4.0",
+ "note": "Label 1 = the Python solution, label 0 = the English task description of the same problem. Not checked against the training data of any candidate.",
+ "rows": 1948,
+ "labels": {
+  "0": 974,
+  "1": 974
+ },
+ "langs": {
+  "en": 1948
+ },
+ "sha256": "1b041977f8bb81601c4117bdd57c1aa02e8ecab98d08cab13506212d4cfb7f7a"
+}

@@ -1,0 +1,22 @@
+{
+ "source": "mteb/MIRACLRetrievalHardNegatives dev; 'answer' = the passage judged relevant",
+ "kinds": {
+  "pos": 450,
+  "easy": 450,
+  "hard": 448
+ },
+ "paper": "Zhang et al. 2023, MIRACL, arXiv 2210.09984",
+ "licence": "CC-BY-SA-4.0",
+ "note": "As miracl_eu, Indian languages.",
+ "rows": 1348,
+ "labels": {
+  "1": 450,
+  "0": 898
+ },
+ "langs": {
+  "hi": 450,
+  "bn": 450,
+  "te": 448
+ },
+ "sha256": "9109723b18f885622a07c50605871ef8909bad6eefd203d0b58a28def2fdcbee"
+}

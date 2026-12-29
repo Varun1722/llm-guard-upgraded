@@ -1,0 +1,23 @@
+{
+ "paper": "arXiv 2303.17568 (CodeGeeX)",
+ "source": "zai-org/humaneval-x",
+ "licence": "Apache-2.0",
+ "note": "164 tasks in 5 languages.",
+ "length": "whole file",
+ "rows": 820,
+ "labels": {
+  "C++": 164,
+  "Go": 164,
+  "Java": 164,
+  "JavaScript": 164,
+  "Python": 164
+ },
+ "langs": {
+  "C++": 164,
+  "Go": 164,
+  "Java": 164,
+  "JavaScript": 164,
+  "Python": 164
+ },
+ "sha256": "0857ea2ba9fe3250031f9b198e22d491f4e99d5e4ca9a3a6f3b5075b4500cc2a"
+}

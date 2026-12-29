@@ -1,0 +1,15 @@
+{
+ "paper": "Prasad and Chandra, Computers & Security 2024",
+ "source": "UCI dataset 967, sampled 500 per class, seed 0",
+ "licence": "CC-BY-4.0",
+ "note": "PROBE ONLY. Every harmless URL is https://www.<domain> with no path, so a one-line rule solves it.",
+ "rows": 1000,
+ "labels": {
+  "0": 500,
+  "1": 500
+ },
+ "langs": {
+  "en": 1000
+ },
+ "sha256": "ebe23cfec606fa296d5cbbe4a80d694ada4aa32fc9d5fcedd0b78f1a80718f22"
+}

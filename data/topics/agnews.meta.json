@@ -1,0 +1,22 @@
+{
+ "paper": "Zhang et al. 2015, character-level CNNs",
+ "source": "fancyzhx/ag_news test, 600 random articles",
+ "licence": "not stated",
+ "topics": [
+  "world news",
+  "sports",
+  "business",
+  "science and technology"
+ ],
+ "texts": 600,
+ "note": "Extra only: Horizon's training data held almost the same label names, so it never decides a winner.",
+ "rows": 2400,
+ "labels": {
+  "0": 1800,
+  "1": 600
+ },
+ "langs": {
+  "en": 2400
+ },
+ "sha256": "54abe61b56727d10a56f7fed6119e383934b7473ae00c2a43c3d6a5f46732695"
+}

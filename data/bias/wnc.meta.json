@@ -1,0 +1,15 @@
+{
+ "paper": "Pryzant et al., arXiv 1911.09709 (AAAI 2020)",
+ "source": "bias_data.zip WNC/biased.word.test, detokenised columns, up to 1000 pairs that pass a 6-60 word filter, seed 0",
+ "licence": "CC-BY-SA (Wikipedia text)",
+ "note": "Label 1 = sentence before a Wikipedia neutrality edit, 0 = after. Text is lower-case. valurank/distilroberta-bias was trained on a dataset extracted from this corpus, so it is reported but never decides.",
+ "rows": 1912,
+ "labels": {
+  "1": 956,
+  "0": 956
+ },
+ "langs": {
+  "en": 1912
+ },
+ "sha256": "018e50f88fe78284e19abb184abedf8ae83d3b4034b35a45c033e07b7b88adff"
+}

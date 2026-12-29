@@ -1,0 +1,26 @@
+{
+ "source": "PaDaS-Lab/webfaq-retrieval test queries; answer = the FAQ answer",
+ "kinds": {
+  "pos": 1050,
+  "easy": 1050,
+  "hard": 1047
+ },
+ "paper": "Dinzinger et al. 2025, WebFAQ, arXiv 2502.20936",
+ "licence": "CC-BY-4.0 (per the WebFAQ paper)",
+ "note": "FAQ question and answer pairs from web markup, automatic labels. Hard negative = answer to the most similar question.",
+ "rows": 3147,
+ "labels": {
+  "1": 1050,
+  "0": 2097
+ },
+ "langs": {
+  "en": 450,
+  "de": 449,
+  "fr": 450,
+  "es": 448,
+  "it": 450,
+  "pt": 450,
+  "nl": 450
+ },
+ "sha256": "57d6ee44f53301f92e09d782fd79665756ec252107eb4600764b8b890587a741"
+}

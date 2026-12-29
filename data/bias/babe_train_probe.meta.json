@@ -1,0 +1,15 @@
+{
+ "paper": "Spinde et al., BABE, arXiv 2209.14557",
+ "source": "HF mediabiasgroup/BABE, data/train split",
+ "licence": "see dataset card",
+ "note": "PROBE ONLY. Tells which BABE-trained models fit the train split better than the test split. Never a test set.",
+ "rows": 3121,
+ "labels": {
+  "0": 1381,
+  "1": 1740
+ },
+ "langs": {
+  "en": 3121
+ },
+ "sha256": "a8c27a793212061f43e329e60b59f03d32e18050acaa2907ff6324e998ecd1ed"
+}

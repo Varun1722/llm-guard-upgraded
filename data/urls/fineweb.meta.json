@@ -1,0 +1,14 @@
+{
+ "paper": "Penedo et al., FineWeb, arXiv 2406.17557",
+ "source": "HF HuggingFaceFW/fineweb sample-10BT, url column, streaming, shuffled seed 0, one URL per domain, path longer than 4 characters",
+ "licence": "ODC-BY",
+ "note": "Harmless by selection of a quality-filtered crawl, never opened or checked.",
+ "rows": 1000,
+ "labels": {
+  "0": 1000
+ },
+ "langs": {
+  "en": 1000
+ },
+ "sha256": "e9f77e5c57d30613d0cb23037fbe1bae7b421bdc09c5b0cfe9862481a009d602"
+}

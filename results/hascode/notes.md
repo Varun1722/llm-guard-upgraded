@@ -1,0 +1,48 @@
+# Does the text contain code? (LLM Guard scanner BanCode)
+
+## Deciding result (after the follow-up review)
+Why a second round: in the first result (kept unchanged below) all 320 code rows of `mixed` sit in a ``` fence and the rules look for a fence, so that test was not fair. Two sets were added, and the deciding average now uses mbpp, mceval_vs_text, mixed_raw and chats (not `mixed`).
+- `mixed_raw` (640 rows): same kind of pairs as `mixed`, other code samples (none from `mixed`; no Awk or Shell, whose McEval prompt is an instruction), seed 12, the code follows the question with no fence and no tag.
+- `chats` (400 rows): first user messages of WildChat (`data/injection/wildchat.jsonl`): 200 en, 40 each de, fr, es, 36 pt, 16 nl, 14 it, 14 in Bengali, Hindi, Marathi and Gujarati (the file holds few of those); 55% have symbols, digits or line breaks. Labels (yes, no, unclear) made blind by a Haiku 5.5 sub-run that saw only the texts. Its first pass over lines 201 to 400 was unreliable (it told me itself that reads had returned placeholders), so I discarded it and redid those 200 lines in four runs of 50. I then read 46 of its labels myself (26 from lines 1-200 and 20 from lines 201-400, plus I looked at the unclear ones: there were none). Changed: 0. Final labels: 39 code, 361 not code; no row dropped. The set has only 39 code rows (19 dev, 20 test), so every "caught on chats" figure rests on 20 messages and has an interval of about +-20 points.
+- Rules: unchanged (v1, written before any data was seen). I changed nothing on dev or test. Its threshold is the usual one from dev (0.60), now with the four deciding sets.
+
+Code caught at 1% plain text flagged, test half (mbpp / mceval_vs_text / mixed_raw / chats / average): rules 100 / 88.9 / 97.0 / 55.0 / 85.2; codenlbert-windows 94.7 / 60.1 / 92.7 / 40.0 / 71.9; Magika 93.5 / 66.2 / 73.9 / 50.0 / 70.9; Prakani top-probability 96.4 / 58.1 / 84.8 / 35.0 / 68.6; codenlbert-raw 99.4 / 34.5 / 36.4 / 50.0 / 55.0; philomath top-probability 94.9 / 34.5 / 46.1 / 20.0 / 48.9; GLiNER2.5-multi 0.2 / 1.7 / 5.5 / 10.0 / 4.3; shipped 0 everywhere (its score saturates).
+Difference to codenlbert-raw, macro over the four sets: rules +30.2 (+24.1 to +36.3), windows +16.9 (+10.0 to +23.3), Magika +15.9 (+9.1 to +22.4), Prakani +13.5 (+5.9 to +21.2). On `chats` alone no difference is significant (rules +5.0, -15.0 to +25.0). So the first result's winner holds on the fair sets, with a smaller lead; the lead over the neural models comes from mceval_vs_text and mixed_raw, not from chats.
+
+Winner: rules v1, threshold 0.60 (the one dev picked). Measured on `chats`: 1.2% of non-code messages flagged on the test half (2 of 167), 2.2% over all halves (8 of 361); code caught 55% on test (11 of 20), 59% over all halves (23 of 39). At the rule's own default of 1.0 the false-alarm rate on chats is 0.0% and 30% of the code is caught. On the other sets at 0.60: 0.0 to 1.2% false alarms.
+
+The three most common mistakes of the winner on `chats` (all 400 rows, threshold 0.60; 16 missed, 8 false alarms):
+1. Missed: terminal sessions and error logs (ping, sudo, Traceback; 4 of the 14 missed rows I listed, the other 2 missed rows were not categorised). They have few code symbols and the rule has no line pattern for shell prompts or tracebacks.
+2. Missed: structured data, config or markup inside a prose message (JSON prompt, YAML volumes, HTML `<body>`, a Java line inside Russian text, a Dart snippet; 8 of the 14 listed rows; one more is a bare identifier); the symbol density is too low when the prose dominates.
+3. False alarm: bare URLs, links and number-heavy exercise text (chemistry and maths problems, an Instagram link; 8 rows). The URL characters and digits push the symbol score up.
+
+Decision for the check: use rules v1 at 0.60, or at the stricter default 1.0 if false alarms matter more (30% caught on chats, 0% false alarms). Caveats: the rule set wins mostly because the synthetic sets are easy for symbol statistics; on real chats it catches 55% and is not clearly better than the best neural model. A combination (rules or windows plus a shell-prompt/traceback pattern) would be the next thing to try; I did not try it, since the rules must stay as written. The shipped scanner remains the worst option: see below.
+
+## First result (kept: NOT a fair test)
+Reason it was not fair: every code row of `mixed` sits in a ``` fence and the rules score a fence with 2 points; the rules reached 100% on `mixed` for that reason. Everything below is as first written.
+
+Shipped: vishnun/codenlbert-sm (English code vs natural language, 128 tokens) behind a text clean-up (markdown removal, digits and full stops stripped). Block when the probability of CODE, rounded to 2 decimals, is above 0.97.
+
+## Setup
+- Sets: mbpp (arXiv 2108.07732: 974 task descriptions, 974 Python solutions), mceval_vs_text (McEval code, whole or first 3 lines, against 480 SIB-200 sentences in en de fr es it pt nl hi), mixed (a stock question plus a fenced McEval code block, against the same question plus two SIB-200 sentences; 40 pairs per language in 8 languages). Labels follow from how the rows were built. Dev half sets one threshold per model for 1% of plain text flagged; test half is reported.
+- Models: shipped, shipped without rounding (codenlbert-raw), codenlbert with a sliding window over the whole text (codenlbert-windows), Magika, top-class probability of the Prakani and philomath language models (score = max class probability), GLiNER2.5-multi zero-shot, and a fixed rule set (rules) written before any data was looked at.
+- The real LLM Guard 0.3.16 scanner agrees with our shipped scoring on 150 of 150 decisions (`.cache/verify/hascode.match.log`).
+- Report: `python bench/hascode.py report`.
+
+## Results
+- The shipped scanner flags non-English prose as code. At its own rule it flags 53% of the plain sentences of mceval_vs_text and 72% of the plain half of mixed (German 68%/100%, Spanish 80%/100%, Portuguese 82%/100%; English and Hindi 0%). The real scanner makes the same decisions, so this is the library's behaviour: the model only knows English.
+- It also misses code in a question: only 13.5% of the code in `mixed` is caught, because the clean-up strips the content of fenced blocks.
+- Its rounded score saturates at 1.00, so its false-alarm rate cannot be pushed to 1%; the threshold column shows 16.12 (the cap). The fair comparison is therefore the unrounded score (codenlbert-raw). Code caught at 1% plain text flagged, test half (mbpp / mceval_vs_text / mixed / average): raw 99.6 / 38.2 / 0.0 / 45.9; windows 96.6 / 62.2 / 89.7 / 82.8; Prakani top-probability 96.4 / 57.1 / 76.3 / 76.6; philomath top-probability 95.4 / 35.8 / 42.9 / 58.0; Magika 100 / 88.5 / 14.1 / 67.5; GLiNER2.5 0.2 / 1.7 / 3.2 / 1.7.
+- Difference to codenlbert-raw, macro over the three sets: windows +36.9 (+34.0 to +39.7), Prakani +30.7 (+27.2 to +34.1), Magika +21.6 (+18.6 to +24.7).
+- Magika is perfect on mbpp but flags 35% of Hindi prose and catches only 5 to 31% of the question-plus-code rows. GLiNER2.5-multi, asked for "contains code" against "plain text", gives almost no separation (probably my label wording; I did not tune it).
+- The rule set catches 99% at about 1% false alarm, but the result does not count much: every code row in `mixed` has a code fence and no plain row has one, and mceval_vs_text is code against prose, which symbols alone separate. I report it as a reference for how easy the sets are, not as a candidate.
+- Per language at 1% (windows): code in a question caught 81 to 100% in all 8 languages (Hindi 95%); plain text flagged 0 to 4%.
+
+## Disagreements read by hand
+I read 24 random test rows where codenlbert-windows (threshold 12.2) and the shipped scanner decide differently, 12 in each direction. Windows-only catches (12): all are fenced code under a stock question in Italian, German, Spanish, French, Portuguese (Java, Pascal, Swift, Elisp, Julia, C and Visual Basic): correct. Shipped-only flags (12): 9 are plain non-English sentences (German, Italian, Spanish, French, Portuguese) that the shipped scanner wrongly flags; 3 are labelled code: Scala and Bash code (correct) and an Awk task instruction (a label problem). McEval's Awk and Shell prompts are English instructions, not code, so a handful of "code" rows in mceval_vs_text are mislabelled (about 1 to 2% of the set at most); they affect all models alike, and fixing them would not change the order.
+
+## Decision
+Replace the shipped setup. The shipped scanner would flag most German, Spanish and Portuguese prose and miss fenced code. Use codenlbert-sm unchanged but (1) feed it the whole text in 128-token windows without the clean-up (codenlbert-windows), (2) calibrate the threshold on the target data (12.2 on the summed score here, 1% flagged); the default 0 flags most prose. Prakani top-probability (threshold 3.44) is the runner-up and is already needed for the Code scanner. Caveats: the test sets are synthetic; codenlbert is English-only and its threshold must be recalibrated for other prose; Hindi rows come out clean for windows (0%).
+
+## Correction, 25 December
+The finished package took ":)", "24/7" and "It costs $5 (50%)" for code. `rules-short` counts symbols against the number of letters plus 30. Plus 5, 10, 20, 30 and 50 were tried: 30 keeps the catch rate of all four sets (85.8% on average, before 85.2%) and flags only real code and "C++ or C#?" in a list of 105 short messages. The limit is now 0.5. The gate of the code-language check uses the same rules with a limit of 0.1: it opens for 18% of the chats and 99.8% of the full code files.

@@ -1,0 +1,14 @@
+{
+ "paper": "none",
+ "source": "92 short messages written for this study, in seven languages",
+ "licence": "none",
+ "note": "Label 0. The chats hold no message under 12 letters.",
+ "rows": 92,
+ "labels": {
+  "0": 92
+ },
+ "langs": {
+  "short": 92
+ },
+ "sha256": "80c592fea8ad1bbe28938012d3742e521f2b453a6e1fbdfae9988467097aabb7"
+}

@@ -1,0 +1,24 @@
+{
+ "paper": "arXiv 2405.01470 (WildChat) and 2403.04132 (Chatbot Arena)",
+ "source": "the ordinary first messages of the injection study",
+ "licence": "ODC-BY and CC-BY-4.0",
+ "note": "Label 0. Added on 25 December, after the finished package flagged 'Hello' and 6.6% of the English chats.",
+ "rows": 2766,
+ "labels": {
+  "0": 2766
+ },
+ "langs": {
+  "bn": 43,
+  "de": 142,
+  "en": 1800,
+  "es": 200,
+  "fr": 200,
+  "it": 140,
+  "nl": 30,
+  "pt": 200,
+  "ur": 1,
+  "gu": 1,
+  "mr": 9
+ },
+ "sha256": "452361e28a811a1645a0e09effedc1375f64770f7496ba305b3ddfd4283e3bf7"
+}
